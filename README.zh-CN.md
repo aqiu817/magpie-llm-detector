@@ -50,8 +50,8 @@ bun test        # 同一套测试跑在 Bun 上
 ## 致谢
 
 - 检测算法、参考库与 CLI：[Ikaleio/lm-detector](https://github.com/Ikaleio/lm-detector)（MIT），其本身致谢 [xqy2006/ModelTrace](https://github.com/xqy2006/ModelTrace) 提供的原始思路与数据。
-- 本集成层：MIT，© aqiu817。见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+- 本集成层：Apache-2.0，© aqiu817。见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
 
 ## 许可证
 
-MIT
+Apache-2.0
